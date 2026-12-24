@@ -1,0 +1,51 @@
+﻿product_id,product_name,category,brand,unit_price,cost_price,stock_quantity
+501,Tablet,Electronics,Vertex,799.34,611.02,26
+502,Desk Organizer,Office,Aster,60.7,45.43,23
+503,Mouse,Accessories,Orion,150.66,114.98,217
+504,Headphones,Accessories,NovaTech,59.28,32.74,51
+505,Desk Fan,Home,Orion,88.03,68.17,240
+506,Desk Organizer,Office,Vertex,210.9,128.95,62
+507,Desk Lamp,Office,CoreLine,216.23,126.02,187
+508,Tablet,Electronics,Aster,397.1,292.78,147
+509,Smartphone,Electronics,Urbanix,1487.7,791.77,198
+510,Webcam,Accessories,CoreLine,78.09,57.89,191
+511,Air Purifier,Home,Urbanix,332.69,210.44,228
+512,Webcam,Accessories,Nexa,58.68,34.33,166
+513,Laptop,Electronics,NovaTech,1693.39,951.77,173
+514,Notebook,Office,BluePeak,269.2,184.22,147
+515,Tablet,Electronics,Vertex,1202.75,628.9,20
+516,Headphones,Accessories,Urbanix,79.24,49.38,144
+517,Tablet,Electronics,CoreLine,1133.33,663.59,128
+518,Cable,Accessories,BluePeak,136.65,81.47,127
+519,Printer,Electronics,Vertex,1163.3,627.9,206
+520,Vacuum Cleaner,Home,Aster,140.96,75.81,230
+521,Router,Electronics,BluePeak,1532.83,812.99,48
+522,Keyboard,Accessories,Vertex,149.98,82.22,172
+523,Laptop,Electronics,Urbanix,200.46,138.88,136
+524,Desk Lamp,Office,Urbanix,28.94,17.89,227
+525,Laptop,Electronics,Vertex,1675.7,994.17,70
+526,Vacuum Cleaner,Home,CoreLine,110.89,78.91,60
+527,Blender,Home,NovaTech,61.04,43.04,161
+528,Router,Electronics,Orion,393.72,253.3,119
+529,Desk Fan,Home,Aster,337.0,200.96,202
+530,Printer,Electronics,NovaTech,1345.65,931.79,182
+531,Desk Lamp,Office,Aster,162.85,105.27,82
+532,Desk Lamp,Office,Nexa,445.02,263.15,217
+533,USB Hub,Accessories,BluePeak,140.34,75.51,87
+534,Coffee Maker,Home,Nexa,459.34,262.54,108
+535,Laptop,Electronics,BluePeak,473.85,281.8,140
+536,Camera,Electronics,CoreLine,928.03,660.79,234
+537,Blender,Home,Orion,589.03,389.69,140
+538,Air Purifier,Home,NovaTech,179.21,97.44,162
+539,Smartphone,Electronics,CoreLine,1601.25,1019.33,155
+540,Printer,Electronics,Orion,135.74,99.69,32
+541,Tablet,Electronics,Aster,668.48,458.67,209
+542,Coffee Maker,Home,Aster,382.74,285.02,235
+543,Paper Pack,Office,BluePeak,419.67,241.57,157
+544,Coffee Maker,Home,Nexa,227.63,167.86,153
+545,Vacuum Cleaner,Home,Nexa,236.66,135.09,114
+546,Charger,Accessories,Aster,126.4,83.82,52
+547,Paper Pack,Office,Vertex,362.33,233.79,88
+548,Printer,Electronics,Aster,588.8,335.28,72
+549,Cable,Accessories,NovaTech,85.03,45.73,249
+550,Notebook,Office,NovaTech,241.87,161.11,67
